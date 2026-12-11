@@ -1,0 +1,195 @@
+{
+  "captured_at": "2026-12-11T20:52:37Z",
+  "date": "2026-12-11",
+  "repo": {
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "stargazers_count": 0,
+    "subscribers_count": 0
+  },
+  "clones": {
+    "count": 125,
+    "uniques": 77,
+    "clones": [
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-11-29T00:00:00Z",
+        "count": 29,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-01T00:00:00Z",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "count": 14,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-12-03T00:00:00Z",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-12-04T00:00:00Z",
+        "count": 13,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-12-05T00:00:00Z",
+        "count": 8,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-12-06T00:00:00Z",
+        "count": 15,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00Z",
+        "count": 5,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00Z",
+        "count": 15,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 10,
+        "uniques": 6
+      }
+    ]
+  },
+  "views": {
+    "count": 32,
+    "uniques": 7,
+    "views": [
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 7,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 6,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-11-29T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-01T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-03T00:00:00Z",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-04T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-05T00:00:00Z",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-12-06T00:00:00Z",
+        "count": 3,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00Z",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
+  },
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 7,
+      "uniques": 6
+    }
+  ],
+  "paths": [
+    {
+      "path": "/minyaozhu/work-plan/graphs/traffic",
+      "title": "/graphs/traffic",
+      "count": 21,
+      "uniques": 1
+    },
+    {
+      "path": "/minyaozhu/work-plan",
+      "title": "Overview",
+      "count": 8,
+      "uniques": 6
+    },
+    {
+      "path": "/minyaozhu/work-plan/pulse",
+      "title": "/pulse",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/minyaozhu/work-plan/discussions/1",
+      "title": "/discussions/1",
+      "count": 1,
+      "uniques": 1
+    }
+  ]
+}
